@@ -7,6 +7,7 @@ Small, tested [Agent Skills](https://agentskills.io) you can drop into Claude Co
 | [`safe-tool-call`](skills/safe-tool-call/SKILL.md) | Checks a shell/tool command before an agent runs it: **allow**, **review**, or **block**, with a named reason |
 | [`prompt-injection-scan`](skills/prompt-injection-scan/SKILL.md) | Scans untrusted text for English and Persian prompt-injection patterns before the agent follows it |
 | [`persian-rtl-text`](skills/persian-rtl-text/SKILL.md) | Normalizes Persian/Arabic-script text: ي/ك → ی/ک, digit variants, spacing and ZWNJ cleanup |
+| [`skill-safety-audit`](skills/skill-safety-audit/SKILL.md) | Audits a downloaded skill before installing it: install hooks, network calls, credential access, encoded payloads |
 
 ## Install
 
